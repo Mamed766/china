@@ -1,0 +1,183 @@
+{
+  "header": {
+    "home": "Home",
+    "services": "Services",
+    "blog": "Blog",
+    "contact": "Contact",
+    "appointment": "Meetings",
+    "consultation": "Consultation",
+    "openCompany": "Open Company",
+    "dropdown": {
+      "companyFormation": "Company Formation (China & Hong Kong)",
+      "accountingLegal": "Accounting & Legal Services",
+      "licenses": "Licenses",
+      "bankAccount": "Bank Account Opening",
+      "productSourcing": "Product Sourcing & Custom Production",
+      "factoryTours": "Factory/Business Tours",
+      "translation": "Translation Service"
+    }
+  },
+  "hero": {
+    "meta": "Initial paperwork in 48 hours · International team · 100+ successful collaborations",
+    "title": {
+      "before": "The ",
+      "highlight": "fastest",
+      "after": " start in China & Hong Kong"
+    },
+    "subtitle": "Company formation, bank account, licenses, accounting and manufacturing — all in one team.",
+    "cta": {
+      "open": "Open Company",
+      "consult": "Get consultation"
+    },
+    "stats": {
+      "one": { "value": "40+", "desc": "successfully incorporated companies" },
+      "two": { "value": "21 days", "desc": "average opening time" },
+      "three": { "value": "200+", "desc": "vetted manufacturer network" },
+      "four": { "value": "4.9/5", "desc": "customer satisfaction" }
+    },
+    "services": {
+      "companyBank": "Company & Bank Account Opening (China & Hong Kong)",
+      "licensesCustoms": "Licenses & Customs",
+      "accountingVat": "Accounting & VAT Refund",
+      "legalSupport": "Legal Support",
+      "productFactory": "Product & Factory Inspection"
+    },
+    "viewAll": "View all services"
+  },
+  "trust": {
+    "privacy": "Privacy guarantee",
+    "support": "24/7 WhatsApp & WeChat support",
+    "tenders": "Best pricing for tender participation"
+  },
+  "servicesGrid": {
+    "heading": "Our Services",
+    "more": "Learn more",
+    "items": {
+      "companySupport": {
+        "title": "Company formation support (China & Hong Kong)",
+        "desc": "Full management of documentation and registration process."
+      },
+      "productFactory": {
+        "title": "Product sourcing & factory inspection",
+        "desc": "Reduce risk through market research, supplier shortlisting, audits and sample shipment."
+      },
+      "bankAccount": {
+        "title": "Bank account opening",
+        "desc": "Bank selection, requirements preparation, and accounting support."
+      },
+      "licenses": {
+        "title": "License acquisition",
+        "desc": "Fast permits and documents for import/export, food, cosmetics, medical products and more."
+      },
+      "accountingVat": {
+        "title": "Accounting & VAT refund",
+        "desc": "Monthly reports, tax filings, and managing VAT refund for exports."
+      },
+      "legalSupport": {
+        "title": "Legal support",
+        "desc": "Contract drafting, compliance checks, and corporate legal advisory."
+      },
+      "customProduction": {
+        "title": "Custom production support",
+        "desc": "Prepare specs, production schedule and quality control to run custom manufacturing."
+      },
+      "factoryTours": {
+        "title": "Factory & business tours",
+        "desc": "Visits to factories and fairs, meeting arrangements, and negotiation support."
+      },
+      "translation": {
+        "title": "Translation service",
+        "desc": "Document and meeting interpretation in Chinese–English–Azerbaijani; local communication support."
+      },
+      "ecommerce": {
+        "title": "E-commerce store setup",
+        "desc": "Opening stores on platforms like Taobao."
+      }
+    }
+  },
+  "consultation": {
+    "heading": "Consultation",
+    "subtitle": "Transparent framework — fill the form for a detailed quote.",
+    "ctaText": "Get consultation",
+    "popularBadge": "Most popular",
+    "plans": {
+      "plan1": {
+        "title": "Company formation & licensing in China",
+        "desc": "We’ll answer all your questions about setting up business in China.",
+        "duration": "1 hour"
+      },
+      "plan2": {
+        "title": "Company formation & licensing in Hong Kong",
+        "desc": "We’ll answer all your questions about setting up business in Hong Kong.",
+        "duration": "1 hour"
+      },
+      "plan3": {
+        "title": "Supplier sourcing / Factory tour — initial call",
+        "desc": "Discuss your product category, target audience, working with suppliers in China/HK, and picking the right manufacturer.",
+        "duration": "1 hour"
+      }
+    }
+  },
+  "blogs": {
+    "title": "Blog",
+    "subtitle": "News, tips and practical insights from the China & Hong Kong business ecosystem.",
+    "searchPlaceholder": "Search: bank account, license, manufacturing...",
+    "search": "Search",
+    "empty": "No content found.",
+    "readMore": "Read more →",
+    "loading": "Loading...",
+    "loadMore": "Show more"
+  },
+  "contact": {
+    "tag": "Contact",
+    "titlePrefix": "Let’s talk about",
+    "titleEmphasis": "your project",
+    "desc": "Company formation, bank account, licenses, accounting — all in one team. Fill the form below and we’ll get back to you.",
+    "badgePrivacy": "Privacy guarantee",
+    "badgeSupport": "24/7 WhatsApp & WeChat support",
+    "badgePricing": "Best pricing for tender participation",
+    "fullName": "Full name *",
+    "email": "Email *",
+    "phone": "Phone",
+    "subject": "Subject *",
+    "message": "Message *",
+    "placeholderName": "John Carter",
+    "placeholderEmail": "john@company.com",
+    "placeholderPhone": "+1 555 000 000",
+    "placeholderSubject": "Company & bank account opening",
+    "placeholderMessage": "Tell us briefly about your needs…",
+    "policyBefore": "By submitting, you agree to our",
+    "policyLink": "Privacy Policy",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Your message has been received. We will contact you as soon as possible.",
+    "error": "A server error occurred.",
+    "invalidEmail": "Enter a valid email.",
+    "metricsCompanies": "successfully incorporated companies",
+    "metricsDays": "average opening time",
+    "metricsSatisfaction": "customer satisfaction"
+  },
+  "footer": {
+    "badgePrivacy": "Privacy guarantee",
+    "badgeSupport": "24/7 WhatsApp & WeChat support",
+    "badgePricing": "Best pricing for tender participation",
+    "brandName": "GLOBAL CHINA",
+    "brandDesc": "Company formation, bank account, licenses, accounting & manufacturing — all in one team.",
+    "companyTitle": "Company",
+    "contactTitle": "Contact",
+    "nav": {
+      "home": "Home",
+      "blog": "Blog",
+      "contact": "Contact",
+      "privacy": "Privacy Policy",
+      "terms": "Terms"
+    },
+    "location": "Shanghai, Baoshan District",
+    "bottom": {
+      "privacy": "Privacy",
+      "cookies": "Cookies",
+      "terms": "Terms"
+    },
+    "copyright": "© {year} Global China Business Services. All rights reserved."
+  }
+}

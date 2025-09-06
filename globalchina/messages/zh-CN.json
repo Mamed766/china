@@ -1,0 +1,183 @@
+{
+  "header": {
+    "home": "首页",
+    "services": "服务",
+    "blog": "博客",
+    "contact": "联系我们",
+    "consultation": "咨询",
+    "appointment": "会议",
+    "openCompany": "公司注册",
+    "dropdown": {
+      "companyFormation": "公司注册（中国 & 香港）",
+      "accountingLegal": "会计与法律服务",
+      "licenses": "许可证",
+      "bankAccount": "银行开户",
+      "productSourcing": "产品采购与定制生产",
+      "factoryTours": "工厂/商务考察",
+      "translation": "翻译服务"
+    }
+  },
+  "hero": {
+    "meta": "48小时完成初步文件 · 国际团队 · 100+ 成功合作",
+    "title": {
+      "before": "在中国与香港开启业务的 ",
+      "highlight": "最快",
+      "after": " 起步"
+    },
+    "subtitle": "公司注册、银行开户、许可证、会计与生产——一支团队全程服务。",
+    "cta": {
+      "open": "注册公司",
+      "consult": "获取咨询"
+    },
+    "stats": {
+      "one": { "value": "40+", "desc": "成功注册的公司" },
+      "two": { "value": "21天", "desc": "平均注册时长" },
+      "three": { "value": "200+", "desc": "已审核生产商网络" },
+      "four": { "value": "4.9/5", "desc": "客户满意度" }
+    },
+    "services": {
+      "companyBank": "公司与银行开户（中国与香港）",
+      "licensesCustoms": "许可证与海关",
+      "accountingVat": "会计与增值税退税",
+      "legalSupport": "法律支持",
+      "productFactory": "产品与工厂检验"
+    },
+    "viewAll": "查看全部服务"
+  },
+  "trust": {
+    "privacy": "隐私保障",
+    "support": "7×24 小时 WhatsApp 与 WeChat 支持",
+    "tenders": "投标参与的最优价格"
+  },
+  "servicesGrid": {
+    "heading": "我们的服务",
+    "more": "了解更多",
+    "items": {
+      "companySupport": {
+        "title": "公司注册支持（中国与香港）",
+        "desc": "文件与注册流程的全程代办。"
+      },
+      "productFactory": {
+        "title": "产品寻源与工厂验厂",
+        "desc": "通过市场调研、供应商筛选、审计与样品寄送来降低风险。"
+      },
+      "bankAccount": {
+        "title": "银行开户",
+        "desc": "匹配合适银行、准备开户材料，并提供会计支持。"
+      },
+      "licenses": {
+        "title": "各类许可证办理",
+        "desc": "快速办理进出口、食品、化妆品、医疗产品等相关许可与资料。"
+      },
+      "accountingVat": {
+        "title": "会计与增值税退税",
+        "desc": "月度报表、税务申报，以及出口增值税退税办理。"
+      },
+      "legalSupport": {
+        "title": "法律支持",
+        "desc": "合同起草、合规检查与公司法顾问。"
+      },
+      "customProduction": {
+        "title": "定制化生产支持",
+        "desc": "制定技术规格与生产计划，进行质量控制，组织定制化生产。"
+      },
+      "factoryTours": {
+        "title": "工厂与商务考察",
+        "desc": "安排参观工厂与展会、组织会面并协助议价。"
+      },
+      "translation": {
+        "title": "翻译服务",
+        "desc": "中英阿三语文件与会议口译，本地沟通支持。"
+      },
+      "ecommerce": {
+        "title": "电商店铺开设",
+        "desc": "在淘宝等平台开设店铺。"
+      }
+    }
+  },
+  "consultation": {
+    "heading": "咨询",
+    "subtitle": "流程透明——填写表单以获取详细报价。",
+    "ctaText": "预约咨询",
+    "popularBadge": "最受欢迎",
+    "plans": {
+      "plan1": {
+        "title": "中国公司注册与许可证办理",
+        "desc": "解答在中国开展业务的所有疑问。",
+        "duration": "1 小时"
+      },
+      "plan2": {
+        "title": "香港公司注册与许可证办理",
+        "desc": "解答在香港开展业务的所有疑问。",
+        "duration": "1 小时"
+      },
+      "plan3": {
+        "title": "供应商寻源 / 工厂参观——初步沟通",
+        "desc": "围绕产品品类、目标客户、与中港厂商合作及如何选择合适工厂进行讨论。",
+        "duration": "1 小时"
+      }
+    }
+  },
+  "blogs": {
+    "title": "博客",
+    "subtitle": "来自中国与香港商业生态的新闻、建议与实操经验。",
+    "searchPlaceholder": "搜索：银行开户、许可证、生产…",
+    "search": "搜索",
+    "empty": "未找到内容。",
+    "readMore": "了解更多 →",
+    "loading": "加载中…",
+    "loadMore": "显示更多"
+  },
+  "contact": {
+    "tag": "联系我们",
+    "titlePrefix": "让我们聊聊",
+    "titleEmphasis": "您的项目",
+    "desc": "公司注册、银行开户、许可证、会计——一站式团队服务。请填写下方表格，我们会尽快联系您。",
+    "badgePrivacy": "隐私保障",
+    "badgeSupport": "24/7 微信与 WhatsApp 支持",
+    "badgePricing": "招标参与最佳价格",
+    "fullName": "姓名 *",
+    "email": "邮箱 *",
+    "phone": "电话",
+    "subject": "主题 *",
+    "message": "留言 *",
+    "placeholderName": "张三",
+    "placeholderEmail": "zhangsan@company.com",
+    "placeholderPhone": "+86 138 0000 0000",
+    "placeholderSubject": "公司注册与银行开户",
+    "placeholderMessage": "请简要描述您的需求…",
+    "policyBefore": "提交即表示您同意我们的",
+    "policyLink": "隐私政策",
+    "send": "发送留言",
+    "sending": "发送中…",
+    "success": "您的留言已收到，我们会尽快联系您。",
+    "error": "服务器错误。",
+    "invalidEmail": "请输入有效邮箱。",
+    "metricsCompanies": "已成功成立的公司",
+    "metricsDays": "平均办理时长",
+    "metricsSatisfaction": "客户满意度"
+  },
+  "footer": {
+    "badgePrivacy": "隐私保障",
+    "badgeSupport": "24/7 微信与 WhatsApp 支持",
+    "badgePricing": "招标参与最佳价格",
+    "brandName": "GLOBAL CHINA",
+    "brandDesc": "公司注册、银行开户、许可证、会计与制造——一站式团队服务。",
+    "companyTitle": "公司",
+    "contactTitle": "联系",
+    "nav": {
+      "home": "首页",
+      "blog": "博客",
+      "contact": "联系我们",
+      "privacy": "隐私政策",
+      "terms": "条款"
+    },
+    "location": "上海市宝山区",
+    "bottom": {
+      "privacy": "隐私",
+      "cookies": "Cookie",
+      "terms": "条款"
+    },
+    "copyright": "© {year} Global China Business Services. 保留所有权利。"
+  }
+}

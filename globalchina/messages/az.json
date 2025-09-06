@@ -1,0 +1,184 @@
+{
+  "header": {
+    "home": "Ana səhifə",
+    "services": "Xidmətlər",
+    "blog": "Bloq",
+    "contact": "Əlaqə",
+    "consultation": "Konsultasiya",
+    "appointment": "Görüşlər",
+    "openCompany": "Şirkət aç",
+    "dropdown": {
+      "companyFormation": "Şirkət açılışı (Çin & Honq Konq)",
+      "accountingLegal": "Mühasibatlıq & Hüquqi xidmətlər",
+      "licenses": "Lisenziyalar",
+      "bankAccount": "Bank hesabı açılması",
+      "productSourcing": "Məhsul tapılması & Fərdi istehsal",
+      "factoryTours": "Zavod/Business turları",
+      "translation": "Tərcümə xidməti"
+    }
+  },
+
+  "hero": {
+    "meta": "48 saatda ilkin sənədləşmə · Beynəlxalq komanda · 100+ uğurlu əməkdaşlıq",
+    "title": {
+      "before": "Çin və Hong Kongda biznesə ",
+      "highlight": "ən sürətli",
+      "after": " start"
+    },
+    "subtitle": "Şirkət açılışı, bank hesabı, lisenziyalar, mühasibatlıq və istehsal – hamısı bir komandada.",
+    "cta": {
+      "open": "Şirkət aç",
+      "consult": "Konsultasiya al"
+    },
+    "stats": {
+      "one": { "value": "40+", "desc": "uğurla açılmış şirkət" },
+      "two": { "value": "21 gün", "desc": "orta açılış müddəti" },
+      "three": { "value": "200+", "desc": "istehsalçı şəbəkəsi" },
+      "four": { "value": "4.9/5", "desc": "müştəri məmnuniyyəti" }
+    },
+    "services": {
+      "companyBank": "Şirkət və Bank Hesabının Açılması (Çin & Hong Kong)",
+      "licensesCustoms": "Lisenziyalar & Gömrük",
+      "accountingVat": "Mühasibatlıq & VAT Refund",
+      "legalSupport": "Hüquqi Dəstək",
+      "productFactory": "Məhsul & Zavod Yoxlanması"
+    },
+    "viewAll": "Bütün xidmətlərə bax"
+  },
+  "trust": {
+    "privacy": "Məxfilik zəmanəti",
+    "support": "7/24 Whatsapp & Wechat dəstəyi",
+    "tenders": "Tenderlərdə iştirak üçün ən uyğun qiymətlər"
+  },
+  "servicesGrid": {
+    "heading": "Xidmətlərimiz",
+    "more": "Daha çox",
+    "items": {
+      "companySupport": {
+        "title": "Şirkət açmaq üçün dəstək (Çin & Hong Kong)",
+        "desc": "Sənədləşmə və qeydiyyat prosesinin tam idarə edilməsi."
+      },
+      "productFactory": {
+        "title": "Məhsul tapılması və zavod yoxlanışı",
+        "desc": "Bazar araşdırması, təchizatçı siyahısı, audit və nümunə göndərimi xidmətləri ilə riskin azaldılması."
+      },
+      "bankAccount": {
+        "title": "Bank hesabının açılması",
+        "desc": "Uyğun bank seçimi, tələblər üzrə hazırlıq və mühasibatlıq dəstəyi."
+      },
+      "licenses": {
+        "title": "Lisenziyaların alınması",
+        "desc": "İdxal/ixrac, qida, kosmetika, tibbi məhsul və digər fəaliyyətlər üçün lazımi icazələrin və sənədlərin sürətli əldə edilməsi."
+      },
+      "accountingVat": {
+        "title": "Mühasibatlıq və VAT Refund",
+        "desc": "Aylıq hesabatlar, vergi bəyannamələri və ixrac üçün ƏDV qaytarılması (VAT Refund) prosesinin idarəsi."
+      },
+      "legalSupport": {
+        "title": "Hüquqi dəstək",
+        "desc": "Müqavilələrin hazırlanması, uyğunluq yoxlaması və korporativ hüquq məsləhəti."
+      },
+      "customProduction": {
+        "title": "Fərdi istehsalat dəstəyi",
+        "desc": "Texniki şərtlərin hazırlanması, istehsal cədvəli və keyfiyyət nəzarəti ilə fərdi istehsalın təşkili."
+      },
+      "factoryTours": {
+        "title": "Zavod və Biznes turları",
+        "desc": "İstehsalat zavodlarına və sərgilərə ziyarət, görüşlərin təşkili və qiymət danışığına dəstək."
+      },
+      "translation": {
+        "title": "Tərcümə xidməti",
+        "desc": "Çin-İngilis-Azərbaycan dillərində sənəd və görüş tərcüməsi, yerli kommunikasiya dəstəyi."
+      },
+      "ecommerce": {
+        "title": "E-ticarət üçün online mağazaların açılması",
+        "desc": "Taobao kimi online ticarət platformalarında mağazaların açılması."
+      }
+    }
+  },
+  "consultation": {
+    "heading": "Konsultasiya",
+    "subtitle": "Şəffaf çərçivə — detallı təklif üçün formu doldurun.",
+    "ctaText": "Konsultasiya al",
+    "popularBadge": "Ən çox seçilən",
+    "plans": {
+      "plan1": {
+        "title": "Çində şirkət açmaq və lisenziya almaq",
+        "desc": "Çində biznes qurulması ilə bağlı bütün suallarınızı cavablandıracayıq.",
+        "duration": "1 saat"
+      },
+      "plan2": {
+        "title": "Hong Kongda şirkət açmaq və lisenziya almaq",
+        "desc": "Hong Kongda biznes qurulması ilə bağlı bütün suallarınızı cavablandıracayıq.",
+        "duration": "1 saat"
+      },
+      "plan3": {
+        "title": "İstehsalçı zavodun tapılması / Zavod turu ilə bağlı ilkin görüş",
+        "desc": "Məhsul kateqoriyanız, müştəri kütləniz və Çin/HK istehsalçıları ilə işləmə, düzgün istehsalçının seçimi barədə müzakirə.",
+        "duration": "1 saat"
+      }
+    }
+  },
+  "blogs": {
+    "title": "Blog",
+    "subtitle": "Çin və Honq Konq biznes ekosistemindən xəbərlər, tövsiyələr və təcrübələr.",
+    "searchPlaceholder": "Axtar: bank hesabı, lisenziya, istehsal...",
+    "search": "Axtar",
+    "empty": "Məzmun tapılmadı.",
+    "readMore": "Daha çox →",
+    "loading": "Yüklənir...",
+    "loadMore": "Daha çox göstər"
+  },
+  "contact": {
+    "tag": "Əlaqə",
+    "titlePrefix": "Layihəniz haqqında danışaq",
+    "titleEmphasis": "sizin layihəniz",
+    "desc": "Şirkət təsisatı, bank hesabı, lisenziyalar, mühasibatlıq — hamısı bir komandada. Aşağıdakı formu doldurun, sizə geri dönək.",
+    "badgePrivacy": "Məxfilik zəmanəti",
+    "badgeSupport": "24/7 WhatsApp & WeChat dəstək",
+    "badgePricing": "Tender iştirakında ən yaxşı qiymət",
+    "fullName": "Ad Soyad *",
+    "email": "Email *",
+    "phone": "Telefon",
+    "subject": "Mövzu *",
+    "message": "Mesaj *",
+    "placeholderName": "John Carter",
+    "placeholderEmail": "john@company.com",
+    "placeholderPhone": "+994 50 000 00 00",
+    "placeholderSubject": "Şirkət və bank hesabı açılışı",
+    "placeholderMessage": "Ehtiyaclarınızı qısa şəkildə qeyd edin…",
+    "policyBefore": "Göndərməklə",
+    "policyLink": "Məxfilik Siyasəti",
+    "send": "Mesaj göndər",
+    "sending": "Göndərilir…",
+    "success": "Mesajınız qəbul olundu. Ən qısa zamanda sizinlə əlaqə saxlayacağıq.",
+    "error": "Server xətası baş verdi.",
+    "invalidEmail": "Düzgün email daxil edin.",
+    "metricsCompanies": "uğurla qeydiyyatdan keçmiş şirkət",
+    "metricsDays": "orta açılış müddəti",
+    "metricsSatisfaction": "müştəri məmnuniyyəti"
+  },
+  "footer": {
+    "badgePrivacy": "Məxfilik zəmanəti",
+    "badgeSupport": "24/7 WhatsApp & WeChat dəstəyi",
+    "badgePricing": "Tender iştirakında ən uyğun qiymətlər",
+    "brandName": "GLOBAL CHINA",
+    "brandDesc": "Şirkət açılışı, bank hesabı, lisenziyalar, mühasibatlıq və istehsal — hamısı bir komandada.",
+    "companyTitle": "Şirkət",
+    "contactTitle": "Əlaqə",
+    "nav": {
+      "home": "Ana səhifə",
+      "blog": "Bloq",
+      "contact": "Əlaqə",
+      "privacy": "Məxfilik Siyasəti",
+      "terms": "Şərtlər"
+    },
+    "location": "Shanghai, Baoshan District",
+    "bottom": {
+      "privacy": "Məxfilik",
+      "cookies": "Kukilər",
+      "terms": "Şərtlər"
+    },
+    "copyright": "© {year} Global China Business Services. Bütün hüquqlar qorunur."
+  }
+}
